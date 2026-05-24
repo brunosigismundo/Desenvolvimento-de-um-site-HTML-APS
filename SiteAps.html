@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt-BR" lang="pt-BR">
+<head>
+  <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APS - Energias Renováveis</title>
+  <link rel="stylesheet" type="text/css" href="SiteAps.css" />
+</head>
+<body>
+  <div id="topo" class="cabecalho-site">
+    <div class="conteiner grade-cabecalho">
+      <div class="logo">
+        <span class="logo-sigla">ER</span>
+        <span class="logo-texto">APS Energias Renováveis</span>
+      </div>
+      <ul class="menu">
+        <li><a href="#pesquisa">Pesquisa</a></li>
+        <li><a href="#importancia">Importância</a></li>
+        <li><a href="#solucoes">Soluções</a></li>  
+        <li><a href="#referencias">Referências</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <div class="destaque">
+      <img class="imagem-destaque" src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Renewable_Energy_on_the_Grid.jpg" alt="Painéis solares e turbinas eólicas conectados à rede elétrica" />
+      <div class="camada-destaque">
+        <div class="conteiner conteudo-destaque">
+          <p class="chamada-pequena">Desenvolvimento de um site em XHTML e CSS</p>
+          <h1>Energias renováveis e a transição para um futuro sustentável</h1>
+          <p class="texto-destaque">
+            Um estudo sobre como fontes limpas, planejamento tecnológico e consumo consciente podem reduzir impactos humanos sobre o meio ambiente.
+          </p>
+          <div class="botoes-destaque">
+            <a class="botao principal" href="#pesquisa">Ver pesquisa</a>
+            <a class="botao secundario" href="#solucoes">Soluções propostas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faixa-numeros">
+      <div class="conteiner grade-numeros">
+        <div class="cartao-numero">
+          <span class="numero-grande">88,2%</span>
+          <span class="texto-numero">da matriz elétrica brasileira veio de fontes renováveis em 2024</span>
+        </div>
+        <div class="cartao-numero">
+          <span class="numero-grande">23,7%</span>
+          <span class="texto-numero">da geração elétrica brasileira foi solar fotovoltaica e eólica em 2024</span>
+        </div>
+        <div class="cartao-numero">
+          <span class="numero-grande">34%</span>
+          <span class="texto-numero">da eletricidade mundial foi renovável em 2025, segundo a IEA</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="pesquisa" class="secao">
+      <div class="conteiner duas-colunas">
+        <div>
+          <p class="titulo-pequeno">Pesquisa</p>
+          <h2>O que são energias renováveis?</h2>
+          <p>
+            Energias renováveis são fontes obtidas de fluxos naturais que se recompõem em escala humana, como luz solar, vento, ciclo das águas, biomassa e calor interno da Terra. Elas não são automaticamente isentas de impacto, pois toda tecnologia exige materiais, território, manutenção e descarte adequado. Mesmo assim, quando bem planejadas, reduzem a dependência de combustíveis fósseis e diminuem emissões de gases de efeito estufa durante a operação.
+          </p>
+          <p>
+            No Brasil, a discussão é especialmente importante porque o país já possui uma matriz elétrica majoritariamente renovável. O Balanço Energético Nacional 2025, com dados de 2024, informa que 88,2% da oferta interna de energia elétrica brasileira foi renovável. O mesmo relatório mostra o avanço da energia eólica e solar fotovoltaica, que juntas representaram 23,7% da geração total de eletricidade no país em 2024.
+          </p>
+        </div>
+        <div class="cartao-dados">
+          <h3>Panorama resumido</h3>
+          <div class="barra">
+            <span class="barra-texto">Matriz elétrica renovável no Brasil</span>
+            <span class="barra-fundo"><span class="barra-preenchida brasil"></span></span>
+            <span class="barra-valor">88,2%</span>
+          </div>
+          <div class="barra">
+            <span class="barra-texto">Solar + eólica no Brasil</span>
+            <span class="barra-fundo"><span class="barra-preenchida solar-eolica"></span></span>
+            <span class="barra-valor">23,7%</span>
+          </div>
+          <div class="barra">
+            <span class="barra-texto">Eletricidade renovável no mundo</span>
+            <span class="barra-fundo"><span class="barra-preenchida mundo"></span></span>
+            <span class="barra-valor">34%</span>
+          </div>
+          <p class="observacao">Dados: EPE/BEN 2025 e IEA Global Energy Review 2026.</p>
+        </div>
+      </div>
+
+      <div class="conteiner abas-fontes">
+        <input type="radio" id="aba-solar" name="fontes" checked="checked" />
+        <input type="radio" id="aba-eolica" name="fontes" />
+        <input type="radio" id="aba-hidro" name="fontes" />
+        <input type="radio" id="aba-biomassa" name="fontes" />
+
+        <div class="botoes-abas">
+          <label for="aba-solar">Solar</label>
+          <label for="aba-eolica">Eólica</label>
+          <label for="aba-hidro">Hidrelétrica</label>
+          <label for="aba-biomassa">Biomassa</label>
+        </div>
+
+        <div class="painel-aba painel-solar">
+          <h3>Energia solar fotovoltaica</h3>
+          <p>
+            Converte a luz do Sol em eletricidade por meio de células fotovoltaicas. É modular, pode ser instalada em telhados, escolas, comércios e usinas, e combina bem com projetos de geração distribuída. Seus principais desafios são a variação entre dia e noite, a necessidade de inversores e o descarte responsável dos painéis ao fim da vida útil.
+          </p>
+        </div>
+
+        <div class="painel-aba painel-eolica">
+          <h3>Energia eólica</h3>
+          <p>
+            Usa turbinas para transformar a energia cinética dos ventos em eletricidade. No Brasil, possui grande potencial em regiões litorâneas e áreas de ventos constantes. Exige estudos ambientais, diálogo com comunidades locais, planejamento de transmissão e cuidado com ruído, paisagem e fauna.
+          </p>
+        </div>
+
+        <div class="painel-aba painel-hidro">
+          <h3>Energia hidrelétrica</h3>
+          <p>
+            Aproveita a força da água para movimentar turbinas. É uma fonte renovável importante na matriz brasileira e ajuda na estabilidade do sistema elétrico. Entretanto, grandes barragens podem alterar rios, deslocar populações e afetar ecossistemas, por isso precisam de avaliação ambiental rigorosa.
+          </p>
+        </div>
+
+        <div class="painel-aba painel-biomassa">
+          <h3>Biomassa e biogás</h3>
+          <p>
+            Utilizam resíduos agrícolas, florestais, urbanos ou industriais para produzir energia. Quando integradas a cadeias produtivas responsáveis, podem aproveitar materiais que seriam desperdiçados. O desafio é garantir origem sustentável, controle de emissões e uso do solo sem competir com alimentos ou florestas.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="importancia" class="secao fundo-claro">
+      <div class="conteiner">
+        <p class="titulo-pequeno">Importância</p>
+        <div class="cartoes">
+          <div class="cartao detalhe-verde">
+            <h3>Clima e qualidade do ar</h3>
+            <p>
+              Substituir fontes fósseis por fontes renováveis reduz emissões na geração de eletricidade, diminui poluentes atmosféricos e contribui para a mitigação das mudanças climáticas.
+            </p>
+          </div>
+          <div class="cartao detalhe-azul">
+            <h3>Segurança energética</h3>
+            <p>
+              Diversificar a matriz com solar, eólica, biomassa e hidrelétrica reduz a dependência de uma única fonte e torna o sistema mais resiliente a crises, secas e variações de preço.
+            </p>
+          </div>
+          <div class="cartao detalhe-amarelo">
+            <h3>Inovação e trabalho</h3>
+            <p>
+              A expansão das renováveis envolve instalação, manutenção, pesquisa, automação, análise de dados e novos modelos de negócio, aproximando tecnologia e sustentabilidade.
+            </p>
+          </div>
+        </div>
+        <p class="texto-largo">
+          A escolha do tema se fundamenta na urgência de reduzir danos ambientais sem interromper o desenvolvimento social. Energia é necessária para estudar, produzir, transportar, comunicar e cuidar da saúde. Portanto, discutir energias renováveis é discutir uma forma de progresso que considera tanto as necessidades humanas quanto os limites ecológicos do planeta.
+        </p>
+      </div>
+    </div>
+
+    <div id="solucoes" class="secao">
+      <div class="conteiner">
+        <p class="titulo-pequeno">Proatividade ambiental</p>
+        <h2>Soluções que mitigam impactos humanos</h2>
+        <div class="lista-solucoes">
+          <div class="item-solucao">
+            <span class="passo">01</span>
+            <div>
+              <h3>Geração distribuída em espaços urbanos</h3>
+              <p>Instalar painéis solares em telhados de escolas, casas, comércios e prédios públicos diminui perdas de transmissão e aproxima a população da produção de energia limpa.</p>
+            </div>
+          </div>
+          <div class="item-solucao">
+            <span class="passo">02</span>
+            <div>
+              <h3>Eficiência antes da expansão</h3>
+              <p>Trocar lâmpadas por LED, melhorar isolamento térmico, usar equipamentos eficientes e evitar desperdícios reduz a necessidade de construir novas usinas.</p>
+            </div>
+          </div>
+          <div class="item-solucao">
+            <span class="passo">03</span>
+            <div>
+              <h3>Sistemas híbridos e armazenamento</h3>
+              <p>Combinar solar, eólica, hidrelétrica, biomassa e baterias ajuda a equilibrar horários de baixa produção e aumenta a confiabilidade do fornecimento.</p>
+            </div>
+          </div>
+          <div class="item-solucao">
+            <span class="passo">04</span>
+            <div>
+              <h3>Descarte e reciclagem de equipamentos</h3>
+              <p>Painéis, baterias e componentes eletrônicos precisam de logística reversa para evitar contaminação e recuperar materiais valiosos.</p>
+            </div>
+          </div>
+          <div class="item-solucao">
+            <span class="passo">05</span>
+            <div>
+              <h3>Educação e participação social</h3>
+              <p>Projetos de energia limpa devem envolver estudantes, moradores, empresas e governos para que a transição seja justa, acessível e bem compreendida.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="secao comparacao">
+      <div class="conteiner">
+        <p class="titulo-pequeno">Organização técnica</p>
+        <h2>Comparativo das principais fontes</h2>
+        <div class="area-tabela">
+          <table summary="Comparativo entre fontes renováveis, vantagens, desafios e aplicações">
+            <thead>
+              <tr>
+                <th>Fonte</th>
+                <th>Como gera energia</th>
+                <th>Vantagens</th>
+                <th>Cuidados necessários</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Solar</td>
+                <td>Luz solar convertida por células fotovoltaicas</td>
+                <td>Escalável, silenciosa e adequada a telhados</td>
+                <td>Intermitência, armazenamento e reciclagem dos módulos</td>
+              </tr>
+              <tr>
+                <td>Eólica</td>
+                <td>Vento movimenta pás conectadas a geradores</td>
+                <td>Alta produção em áreas de bons ventos</td>
+                <td>Licenciamento, transmissão, ruído e impactos locais</td>
+              </tr>
+              <tr>
+                <td>Hidrelétrica</td>
+                <td>Fluxo de água aciona turbinas</td>
+                <td>Boa capacidade de armazenamento e estabilidade</td>
+                <td>Alteração de rios, deslocamentos e biodiversidade</td>
+              </tr>
+              <tr>
+                <td>Biomassa</td>
+                <td>Matéria orgânica é convertida em calor, eletricidade ou combustível</td>
+                <td>Aproveita resíduos e pode gerar energia constante</td>
+                <td>Origem sustentável, emissões e competição por uso do solo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="referencias" class="secao referencias">
+      <div class="conteiner">
+        <p class="titulo-pequeno">Fontes consultadas</p>
+        <h2>Referências da pesquisa</h2>
+        <ul>
+          <li>Empresa de Pesquisa Energética. <a href="https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2025">Relatório Síntese do Balanço Energético Nacional 2025, ano-base 2024</a>. Acesso em 12 abril 2026.</li>
+          <li>International Energy Agency. <a href="https://www.iea.org/reports/global-energy-review-2026/electricity-supply">Global Energy Review 2026: Electricity supply</a>. Acesso em 13 abril 2026.</li>
+          <li>International Energy Agency. <a href="https://www.iea.org/energy-system/renewables">Renewables - Energy System</a>. Acesso em 2 maio 2026.</li>
+          <li>Intergovernmental Panel on Climate Change. <a href="https://www.ipcc.ch/report/sixth-assessment-report-cycle/4/">AR6 Synthesis Report: Climate Change 2023</a>. Acesso em 7 maio 2026.</li>
+          <li>Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Renewable_Energy_on_the_Grid.jpg">Imagem Renewable Energy on the Grid.jpg</a>, licença CC0. Acesso em 18 maio 2026.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="rodape">
+    <div class="conteiner grade-rodape">
+      <p>APS - Desenvolvimento de um site em XHTML e CSS sobre energias renováveis.</p>
+      <p><a href="#topo">Voltar ao topo</a></p>
+    </div>
+  </div>
+</body>
+</html>
